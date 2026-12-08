@@ -4,13 +4,11 @@ import { Faq } from "@/components/Faq";
 import { Gallery } from "@/components/Gallery";
 import { JoinCta } from "@/components/JoinCta";
 import { Partners } from "@/components/Partners";
-import { People } from "@/components/People";
 import { TodayBanner } from "@/components/TodayBanner";
 import { accentBorders, Container, primaryButton, Section, secondaryButton } from "@/components/ui";
 import { YearLine } from "@/components/YearLine";
 import { activities, faqs } from "@/data/community";
 import { site } from "@/data/site";
-import { organizers } from "@/data/team";
 
 export default function HomePage() {
   return (
@@ -45,11 +43,6 @@ export default function HomePage() {
 
       <EventLists pastLimit={3} />
       <Gallery />
-
-      <Section title="Meet the organizers">
-        <People people={organizers} />
-        <div className="mt-8"><Link className={secondaryButton} href="/team/">Meet the team</Link></div>
-      </Section>
 
       <Partners />
       <Section title="New here?"><Faq items={faqs} /></Section>

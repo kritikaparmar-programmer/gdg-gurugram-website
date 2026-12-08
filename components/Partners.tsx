@@ -6,12 +6,18 @@ function Row({ title, list }: { title: string; list: Partner[] }) {
     <div>
       <h3 className="mb-4 text-xl font-semibold">{title}</h3>
       {list.length ? (
-        <ul className="flex flex-wrap gap-4">
+        <ul className="flex flex-wrap gap-3">
           {list.map((p) => (
-            <li key={p.name} className="flex min-h-20 items-center gap-3 rounded-2xl bg-surface px-6 py-4 font-semibold">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              {p.logo && <img src={p.logo} alt="" className="h-10 w-auto" />}
-              {p.name}
+            <li key={p.name}>
+              {p.url ? (
+                <a href={p.url} target="_blank" rel="noopener noreferrer" className="flex min-h-14 items-center gap-3 rounded-2xl bg-surface px-5 py-3 font-semibold hover:bg-line">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  {p.logo && <img src={p.logo} alt="" className="h-8 w-auto" />}
+                  {p.name}
+                </a>
+              ) : (
+                <span className="flex min-h-14 items-center gap-3 rounded-2xl bg-surface px-5 py-3 font-semibold">{p.name}</span>
+              )}
             </li>
           ))}
         </ul>

@@ -1,5 +1,5 @@
 export type Faq = { q: string; a: string };
-export type Partner = { name: string; logo?: string };
+export type Partner = { name: string; logo?: string; url?: string };
 export type Photo = { src: string; alt: string };
 
 export const activities = [
@@ -17,9 +17,22 @@ export const faqs: Faq[] = [
   { q: "How do I join?", a: "Use the Join button. It opens our page on the Google Developer Groups platform, where you can become a member." },
 ];
 
-// Add current sponsors and partners. Empty lists show a placeholder.
-export const sponsors: Partner[] = [];
-export const partners: Partner[] = [];
+// From the chapter page on the GDG platform. Names come from each site's address,
+// so check the spelling. Add `logo: "/images/name.png"` once you have a logo file.
+export const sponsors: Partner[] = [
+  { name: "Rezoomex", url: "https://www.rezoomex.com/" },
+];
+export const partners: Partner[] = [
+  { name: "Commudle", url: "https://www.commudle.com/" },
+  { name: "JetBrains", url: "https://www.jetbrains.com/" },
+  { name: "FuturixAI", url: "https://www.futurixai.com/" },
+  { name: "The Sharp Token", url: "https://thesharptoken.com/" },
+  { name: "C# Corner", url: "https://www.c-sharpcorner.com/" },
+  { name: "Web3 Universe", url: "https://web3universe.today/" },
+  { name: "Hiked", url: "https://hiked.in/" },
+  { name: "IndiaAI Impact", url: "https://impact.indiaai.gov.in" },
+  { name: "TechYuva", url: "https://www.techyuva.org" },
+];
 
 // Event photos live in public/images. An empty list shows placeholders.
 export const photos: Photo[] = [
