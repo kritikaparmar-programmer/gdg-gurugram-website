@@ -50,5 +50,5 @@ To preview a date, add it to a page address, for example
 - [ ] Organizers approve the text, including the "What we do" and "What we care about" copy
 - [ ] Confirm DevFest start time (sources say both 9:30 and 10:00) and Creator panelists
 - [ ] Confirm member count (5,121 on the GDG platform; Commudle shows 16,845)
-- [ ] Add logo, photos, volunteers, sponsors, partners and contact email
+- [ ] Add logo, volunteers, sponsors and partners
 - [ ] Test the ticket button, map and video on the live site

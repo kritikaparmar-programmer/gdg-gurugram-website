@@ -21,5 +21,9 @@ export const faqs: Faq[] = [
 export const sponsors: Partner[] = [];
 export const partners: Partner[] = [];
 
-// Add event photos from public/images. An empty list shows placeholders.
-export const photos: Photo[] = [];
+// Event photos live in public/images. An empty list shows placeholders.
+export const photos: Photo[] = [
+  { src: "/images/devfest-2025.jpg", alt: "Attendees and organizers pose in front of the DevFest Gurugram 2025 screen" },
+  { src: "/images/devfest-community.jpg", alt: "A large DevFest group photo in a hall with chandeliers" },
+  { src: "/images/devfest-2022.jpg", alt: "The DevFest 2022 Gurugram team and volunteers flash peace signs on stage" },
+];

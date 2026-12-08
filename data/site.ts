@@ -5,8 +5,8 @@ export const site = {
     "GDG Gurugram is a community of builders, innovators and technologists who learn, share and build together in NCR's tech corridor.",
   members: "5,121",
   joinUrl: "https://gdg.community.dev/gdg-gurugram/",
-  // Add the chapter email, for example "hello@example.org". Empty shows a placeholder.
-  contactEmail: "",
+  // Chapter email shown in the footer and on the About page.
+  contactEmail: "gdggurugram@gmail.com",
   // Put a file in public/images and set its path, for example "/images/logo.png".
   logo: "",
   // Social handles show as plain text. Set to true to turn them into links.
