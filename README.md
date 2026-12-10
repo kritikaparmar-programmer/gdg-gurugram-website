@@ -25,10 +25,11 @@ GitHub Pages on a `github.io/<repo>` address also needs `basePath` set in `next.
 | What | File |
 |---|---|
 | Name, member count, email, logo, social handles | `data/site.ts` |
+| Browser-tab icon | `app/icon.png` and `app/apple-icon.png` |
 | Events | `data/events.ts` |
 | Organizers and volunteers | `data/team.ts` |
 | FAQ, sponsors, partners, photos | `data/community.ts` |
-| DevFest tickets, agenda, speakers, venue | `data/devfest.ts` |
+| DevFest tickets, feedback form, agenda, speakers, venue | `data/devfest.ts` |
 
 Images go in `public/images/`. Content does not sync from the GDG platform or Commudle.
 The date and time in the DevFest page heading and FAQ are written as text, so change those too if they move.
@@ -40,7 +41,10 @@ The date and time in the DevFest page heading and FAQ are written as text, so ch
 | Before 12 Dec | DevFest is listed under "Coming up"; ticket button shows |
 | 12 Dec | "Happening today" banner on Home and Events |
 | 12 Dec, 9:30 AM | Ticket button is hidden |
+| 12 Dec, after the event | Banner link changes to "Share your feedback" |
 | 13 Dec | Banner goes away; DevFest moves to past events |
+
+The feedback prompt on Home and the DevFest page appears once the event starts.
 
 To preview a date, add it to a page address, for example
 `/?now=2026-12-12T11:00:00+05:30`. Reload with the same ending on each page.
@@ -49,6 +53,5 @@ To preview a date, add it to a page address, for example
 
 - [ ] Organizers approve the text, including the "What we do" and "What we care about" copy
 - [ ] Confirm DevFest start time (sources say both 9:30 and 10:00) and Creator panelists
-- [ ] Confirm member count (5,121 on the GDG platform; Commudle shows 16,845)
-- [ ] Add logo, volunteers, sponsors and partners
+- [ ] Add volunteers and sponsor or partner logos
 - [ ] Test the ticket button, map and video on the live site

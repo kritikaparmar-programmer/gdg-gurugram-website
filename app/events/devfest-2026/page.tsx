@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Agenda } from "@/components/Agenda";
 import { Faq } from "@/components/Faq";
+import { FeedbackCta } from "@/components/FeedbackCta";
 import { TicketPanel } from "@/components/TicketPanel";
 import { accentBorders, Container, Section } from "@/components/ui";
 import { devfest, devfestFaqs, speakers } from "@/data/devfest";
@@ -67,6 +68,7 @@ export default function DevFestPage() {
       </Section>
 
       <Section title="Good to know"><Faq items={devfestFaqs} /></Section>
+      <FeedbackCta />
     </>
   );
 }

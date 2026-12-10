@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { EventLists } from "@/components/EventLists";
 import { Faq } from "@/components/Faq";
+import { FeedbackCta } from "@/components/FeedbackCta";
 import { Gallery } from "@/components/Gallery";
 import { JoinCta } from "@/components/JoinCta";
 import { Partners } from "@/components/Partners";
@@ -42,10 +43,11 @@ export default function HomePage() {
       </Section>
 
       <EventLists pastLimit={3} />
-      <Gallery />
+      <Gallery limit={6} />
 
       <Partners />
       <Section title="New here?"><Faq items={faqs} /></Section>
+      <FeedbackCta />
       <JoinCta />
     </>
   );

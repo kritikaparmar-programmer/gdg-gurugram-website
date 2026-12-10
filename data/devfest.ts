@@ -2,6 +2,8 @@ export const devfest = {
   slug: "devfest-2026",
   ticketUrl: "https://www.commudle.com/fill-form/5355",
   price: "₹699",
+  // Shown after the event starts. Set to "" to hide the feedback prompts.
+  feedbackUrl: "https://www.commudle.com/fill-form/5395",
   venueName: "Google Office, Signature Towers",
   address:
     "Signature Towers III, Tower B, Sector 15 Part 2, Silokhera, Gurugram, Haryana 122001",

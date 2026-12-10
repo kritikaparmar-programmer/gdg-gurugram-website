@@ -3,12 +3,12 @@ export const site = {
   name: "GDG Gurugram",
   description:
     "GDG Gurugram is a community of builders, innovators and technologists who learn, share and build together in NCR's tech corridor.",
-  members: "5,121",
+  members: "17,000+",
   joinUrl: "https://gdg.community.dev/gdg-gurugram/",
   // Chapter email shown in the footer and on the About page.
   contactEmail: "gdggurugram@gmail.com",
-  // Put a file in public/images and set its path, for example "/images/logo.png".
-  logo: "",
+  // Logo icon shown in the header. The browser-tab icon is app/icon.png.
+  logo: "/images/gdg-logo-icon.png",
   // Social handles show as plain text. Set to true to turn them into links.
   showSocialLinks: false,
   socials: [
